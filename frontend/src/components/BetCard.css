@@ -1,0 +1,163 @@
+.bet-card {
+  background-color: #242b3d;
+  border-radius: 10px;
+  padding: 1.25rem;
+  border: 1px solid #2a3142;
+  transition: all 0.2s ease;
+}
+
+.bet-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.2);
+  transform: translateY(-2px);
+}
+
+.bet-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 0.875rem;
+  border-bottom: 1px solid #2a3142;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.player-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #e1e8ed;
+}
+
+.league-badge {
+  background-color: #2a3142;
+  color: #8899a6;
+  padding: 0.25rem 0.625rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.bet-direction {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+}
+
+.bet-direction.over {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.bet-direction.under {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.bet-card-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #8899a6;
+  font-weight: 500;
+}
+
+.stat-line {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #e1e8ed;
+}
+
+.probability-info {
+  text-align: right;
+}
+
+.probability-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.probability-label {
+  font-size: 0.75rem;
+  color: #8899a6;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.probability-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bet-card-footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid #2a3142;
+}
+
+.odds-detail,
+.line-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.odds-label,
+.line-label {
+  font-size: 0.7rem;
+  color: #8899a6;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.odds-value,
+.line-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #e1e8ed;
+}
+
+@media (max-width: 768px) {
+  .bet-card-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .probability-info {
+    text-align: left;
+  }
+
+  .bet-card-footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
